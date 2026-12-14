@@ -1,0 +1,6 @@
+{
+  "name": "Control de Ventas y Abonos",
+  "description": "Aplicación web móvil PWA para registrar ventas a crédito, controlar abonos, gestionar cuentas de clientes y enviar recordatorios por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
